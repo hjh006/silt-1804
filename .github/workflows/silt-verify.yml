@@ -1,0 +1,65 @@
+name: Silt public cold start
+'on':
+  workflow_dispatch:
+    inputs:
+      reviewed_commit:
+        description: Reviewed default branch commit (40 lowercase hex)
+        type: string
+        required: true
+      archive_sha256:
+        description: Independent SHA-256 of the reviewed Silt ZIP (64 lowercase hex)
+        type: string
+        required: true
+permissions:
+  contents: read
+
+jobs:
+  disposable:
+    # One dispatch only. A skipped first run also consumes the run number.
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.event.repository.visibility == 'public' &&
+      github.event.repository.private == false &&
+      github.event.repository.fork == false &&
+      github.ref_type == 'branch' &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      github.run_number == '1' && github.run_attempt == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      COMPOSE_PROJECT_NAME: silt-cold-${{ github.run_id }}
+    steps:
+      - name: Checkout the dispatch commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+          submodules: false
+          lfs: false
+          show-progress: false
+
+      - name: Verify commit, reconstruct ZIP and unpack into empty project
+        id: prep
+        shell: bash
+        timeout-minutes: 1
+        env:
+          REVIEWED_COMMIT: ${{ inputs.reviewed_commit }}
+          PACKAGE_SHA256: ${{ inputs.archive_sha256 }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF" == "refs/heads/$DEFAULT_BRANCH" ]]
+          python3 -I -B ci/prepare.py
+          bash "$RUNNER_TEMP/$COMPOSE_PROJECT_NAME/ci/run.sh" preflight
+
+      - name: Fresh stack and restart checks
+        shell: bash
+        timeout-minutes: 9
+        run: timeout --kill-after=15s 500s bash "$RUNNER_TEMP/$COMPOSE_PROJECT_NAME/ci/run.sh" exercise
+
+      - name: Clean only this isolated stack
+        if: ${{ always() && steps.prep.outcome == 'success' }}
+        shell: bash
+        timeout-minutes: 2
+        run: timeout --kill-after=10s 85s bash "$RUNNER_TEMP/$COMPOSE_PROJECT_NAME/ci/run.sh" cleanup
