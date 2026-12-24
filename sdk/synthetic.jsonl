@@ -1,0 +1,280 @@
+{"id":"panel-001","split":"panel","scenario":"登记_多字段","text":"候选人：王弧零；联系电话：10031176923；证件号码：00079119840101781X。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":24,"kind":"phone"},{"start":30,"end":48,"kind":"id_card"}]}
+{"id":"panel-002","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000271828181142，登记批次：DEMO-11。","spans":[{"start":5,"end":21,"kind":"bank_card"}]}
+{"id":"panel-003","split":"panel","scenario":"姓名_外文","text":"Name: Orelvi Nexudo.","spans":[{"start":6,"end":19,"kind":"name"}]}
+{"id":"panel-004","split":"panel","scenario":"姓名_中文对话","text":"你好，我叫王弧零，请回电。","spans":[{"start":5,"end":8,"kind":"name"}]}
+{"id":"panel-005","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86 10031176923，请在周内致电。","spans":[{"start":5,"end":20,"kind":"phone"}]}
+{"id":"panel-006","split":"panel","scenario":"回填_重复值","text":"联系人 王弧零，电话 10031176923。再次核对，姓名 王弧零，号码 10031176923。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":22,"kind":"phone"},{"start":31,"end":34,"kind":"name"},{"start":38,"end":49,"kind":"phone"}]}
+{"id":"panel-007","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：00079119840101781X；银行卡号：0000271828181142。","spans":[{"start":4,"end":22,"kind":"id_card"},{"start":28,"end":44,"kind":"bank_card"}]}
+{"id":"panel-008","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00079119840101781X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-009","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在弦枢省棱零市虚线区斜率路27号A栋3单元501室，仅供定位。","spans":[{"start":4,"end":28,"kind":"address"}]}
+{"id":"panel-010","split":"panel","scenario":"住址_混排","text":"配送地址：弦枢市棱零区曲面工业园A座 12F-121室；收件人：王弧零。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-011","split":"panel","scenario":"住址_无标签","text":"弦枢省棱零市虚线区斜率路27号A栋3单元501室，请先致电10031176923。","spans":[{"start":0,"end":24,"kind":"address"},{"start":29,"end":40,"kind":"phone"}]}
+{"id":"panel-012","split":"panel","scenario":"同句_双人双号","text":"联系人 Orelvi Nexudo，电话 10031176923。紧急联系人：陈星柒，手机：110 8090 3100。","spans":[{"start":4,"end":17,"kind":"name"},{"start":21,"end":32,"kind":"phone"},{"start":39,"end":42,"kind":"name"},{"start":46,"end":59,"kind":"phone"}]}
+{"id":"panel-013","split":"panel","scenario":"混合_换行","text":"姓名：王弧零\n地址：弦枢市棱零区曲面工业园A座 12F-121室\n身份证号：00079119840101781X\n银行卡：0000271828181142\n电话：10031176923","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":56,"kind":"id_card"},{"start":61,"end":77,"kind":"bank_card"},{"start":81,"end":92,"kind":"phone"}]}
+{"id":"panel-014","split":"panel","scenario":"负例_订单号","text":"订单编号：10288573041，配送批次 02-11，请按时送达。","spans":[]}
+{"id":"panel-015","split":"panel","scenario":"负例_说明","text":"第 1 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-016","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1111，手机 101****2201，剩余 30 个名额。","spans":[]}
+{"id":"panel-017","split":"panel","scenario":"登记_多字段","text":"候选人：陈星柒；联系电话：１０１ ３１３４ ６９５４；证件号码：０００７９２ １９８５０２０２ ７８２１。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-018","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 ００００ ２７１８ ２８８９ １２１５，登记批次：DEMO-12。","spans":[{"start":5,"end":24,"kind":"bank_card"}]}
+{"id":"panel-019","split":"panel","scenario":"姓名_外文","text":"外文姓名：Yuravix Miozel.","spans":[{"start":5,"end":19,"kind":"name"}]}
+{"id":"panel-020","split":"panel","scenario":"姓名_中文对话","text":"我是陈星柒，目前在岗。","spans":[{"start":2,"end":5,"kind":"name"}]}
+{"id":"panel-021","split":"panel","scenario":"中国区号_变体","text":"联系号码 0086-１０１ ３１３４ ６９５４，请在周内致电。","spans":[{"start":5,"end":23,"kind":"phone"}]}
+{"id":"panel-022","split":"panel","scenario":"回填_重复值","text":"联系人 陈星柒，电话 １０１ ３１３４ ６９５４。再次核对，姓名 陈星柒，号码 １０１ ３１３４ ６９５４。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-023","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：０００７９２ １９８５０２０２ ７８２１；银行卡号：００００ ２７１８ ２８８９ １２１５。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":49,"kind":"bank_card"}]}
+{"id":"panel-024","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000792198502027821，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-025","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在烁幺省墨幺市虚线区斜率路28号B栋4单元502室，仅供定位。","spans":[{"start":4,"end":28,"kind":"address"}]}
+{"id":"panel-026","split":"panel","scenario":"住址_混排","text":"配送地址：烁幺市墨幺区曲面工业园B座 13F-122室；收件人：陈星柒。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-027","split":"panel","scenario":"住址_无标签","text":"烁幺省墨幺市虚线区斜率路28号B栋4单元502室，请先致电１０１ ３１３４ ６９５４。","spans":[{"start":0,"end":24,"kind":"address"},{"start":29,"end":42,"kind":"phone"}]}
+{"id":"panel-028","split":"panel","scenario":"同句_双人双号","text":"联系人 Yuravix Miozel，电话 １０１ ３１３４ ６９５４。紧急联系人：赵弦幺，手机：111 8091 3101。","spans":[{"start":4,"end":18,"kind":"name"},{"start":22,"end":35,"kind":"phone"},{"start":42,"end":45,"kind":"name"},{"start":49,"end":62,"kind":"phone"}]}
+{"id":"panel-029","split":"panel","scenario":"混合_换行","text":"姓名：陈星柒\n地址：烁幺市墨幺区曲面工业园B座 13F-122室\n身份证号：０００７９２ １９８５０２０２ ７８２１\n银行卡：００００ ２７１８ ２８８９ １２１５\n电话：１０１ ３１３４ ６９５４","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":82,"kind":"bank_card"},{"start":86,"end":99,"kind":"phone"}]}
+{"id":"panel-030","split":"panel","scenario":"负例_订单号","text":"订单编号：10388573042，配送批次 02-12，请按时送达。","spans":[]}
+{"id":"panel-031","split":"panel","scenario":"负例_说明","text":"第 2 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-032","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1112，手机 102****2202，剩余 29 个名额。","spans":[]}
+{"id":"panel-033","split":"panel","scenario":"登记_多字段","text":"候选人：赵弦幺；联系电话：102-3151-6985；证件号码：000793-19860303-783X。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-034","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000-2718-2960-1288-612，登记批次：DEMO-13。","spans":[{"start":5,"end":28,"kind":"bank_card"}]}
+{"id":"panel-035","split":"panel","scenario":"姓名_外文","text":"Applicant: Wivora-Vex Iluno.","spans":[{"start":11,"end":27,"kind":"name"}]}
+{"id":"panel-036","split":"panel","scenario":"姓名_中文对话","text":"紧急联系人：赵弦幺（晚班）。","spans":[{"start":6,"end":9,"kind":"name"}]}
+{"id":"panel-037","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86-102-3151-6985，请在周内致电。","spans":[{"start":5,"end":22,"kind":"phone"}]}
+{"id":"panel-038","split":"panel","scenario":"回填_重复值","text":"联系人 赵弦幺，电话 102-3151-6985。再次核对，姓名 赵弦幺，号码 102-3151-6985。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-039","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000793-19860303-783X；银行卡号：0000-2718-2960-1288-612。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":53,"kind":"bank_card"}]}
+{"id":"panel-040","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00079319860303783X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-041","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在星幺省零轴市虚线区斜率路29号C栋5单元503室，仅供定位。","spans":[{"start":4,"end":28,"kind":"address"}]}
+{"id":"panel-042","split":"panel","scenario":"住址_混排","text":"配送地址：星幺市零轴区曲面工业园C座 14F-123室；收件人：赵弦幺。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-043","split":"panel","scenario":"住址_无标签","text":"星幺省零轴市虚线区斜率路29号C栋5单元503室，请先致电102-3151-6985。","spans":[{"start":0,"end":24,"kind":"address"},{"start":29,"end":42,"kind":"phone"}]}
+{"id":"panel-044","split":"panel","scenario":"同句_双人双号","text":"联系人 Wivora-Vex Iluno，电话 102-3151-6985。紧急联系人：蔡砾零，手机：112 8092 3102。","spans":[{"start":4,"end":20,"kind":"name"},{"start":24,"end":37,"kind":"phone"},{"start":44,"end":47,"kind":"name"},{"start":51,"end":64,"kind":"phone"}]}
+{"id":"panel-045","split":"panel","scenario":"混合_换行","text":"姓名：赵弦幺\n地址：星幺市零轴区曲面工业园C座 14F-123室\n身份证号：000793-19860303-783X\n银行卡：0000-2718-2960-1288-612\n电话：102-3151-6985","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":86,"kind":"bank_card"},{"start":90,"end":103,"kind":"phone"}]}
+{"id":"panel-046","split":"panel","scenario":"负例_订单号","text":"订单编号：10488573043，配送批次 02-13，请按时送达。","spans":[]}
+{"id":"panel-047","split":"panel","scenario":"负例_说明","text":"第 3 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-048","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1113，手机 103****2203，剩余 28 个名额。","spans":[]}
+{"id":"panel-049","split":"panel","scenario":"登记_多字段","text":"候选人：蔡砾零；联系电话：103‐3168‐7016；证件号码：000794‐19870404‐7843。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-050","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000‐2718‐3031‐1361‐91，登记批次：DEMO-14。","spans":[{"start":5,"end":27,"kind":"bank_card"}]}
+{"id":"panel-051","split":"panel","scenario":"姓名_外文","text":"I am Zivrane O’Voru.","spans":[{"start":5,"end":19,"kind":"name"}]}
+{"id":"panel-052","split":"panel","scenario":"姓名_中文对话","text":"报名人是蔡砾零。","spans":[{"start":4,"end":7,"kind":"name"}]}
+{"id":"panel-053","split":"panel","scenario":"中国区号_变体","text":"联系号码 86 103‐3168‐7016，请在周内致电。","spans":[{"start":5,"end":21,"kind":"phone"}]}
+{"id":"panel-054","split":"panel","scenario":"回填_重复值","text":"联系人 蔡砾零，电话 103‐3168‐7016。再次核对，姓名 蔡砾零，号码 103‐3168‐7016。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-055","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000794‐19870404‐7843；银行卡号：0000‐2718‐3031‐1361‐91。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":52,"kind":"bank_card"}]}
+{"id":"panel-056","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000794198704047843，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-057","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在幺环省弧幺市虚线区斜率路30号D栋6单元504室，仅供定位。","spans":[{"start":4,"end":28,"kind":"address"}]}
+{"id":"panel-058","split":"panel","scenario":"住址_混排","text":"配送地址：幺环市弧幺区曲面工业园D座 15F-124室；收件人：蔡砾零。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-059","split":"panel","scenario":"住址_无标签","text":"幺环省弧幺市虚线区斜率路30号D栋6单元504室，请先致电103‐3168‐7016。","spans":[{"start":0,"end":24,"kind":"address"},{"start":29,"end":42,"kind":"phone"}]}
+{"id":"panel-060","split":"panel","scenario":"同句_双人双号","text":"联系人 Zivrane O’Voru，电话 103‐3168‐7016。紧急联系人：苏弧叁，手机：113 8093 3103。","spans":[{"start":4,"end":18,"kind":"name"},{"start":22,"end":35,"kind":"phone"},{"start":42,"end":45,"kind":"name"},{"start":49,"end":62,"kind":"phone"}]}
+{"id":"panel-061","split":"panel","scenario":"混合_换行","text":"姓名：蔡砾零\n地址：幺环市弧幺区曲面工业园D座 15F-124室\n身份证号：000794‐19870404‐7843\n银行卡：0000‐2718‐3031‐1361‐91\n电话：103‐3168‐7016","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":85,"kind":"bank_card"},{"start":89,"end":102,"kind":"phone"}]}
+{"id":"panel-062","split":"panel","scenario":"负例_订单号","text":"订单编号：10588573044，配送批次 02-14，请按时送达。","spans":[]}
+{"id":"panel-063","split":"panel","scenario":"负例_说明","text":"第 4 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-064","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1114，手机 104****2204，剩余 27 个名额。","spans":[]}
+{"id":"panel-065","split":"panel","scenario":"登记_多字段","text":"候选人：苏弧叁；联系电话：104－3185－7047；证件号码：000795－19880505－785X。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-066","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000－2718－3102－1434，登记批次：DEMO-15。","spans":[{"start":5,"end":24,"kind":"bank_card"}]}
+{"id":"panel-067","split":"panel","scenario":"姓名_外文","text":"Name: Xanovi Qaeryn.","spans":[{"start":6,"end":19,"kind":"name"}]}
+{"id":"panel-068","split":"panel","scenario":"姓名_中文对话","text":"你好，我叫苏弧叁，请回电。","spans":[{"start":5,"end":8,"kind":"name"}]}
+{"id":"panel-069","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86 104－3185－7047，请在周内致电。","spans":[{"start":5,"end":22,"kind":"phone"}]}
+{"id":"panel-070","split":"panel","scenario":"回填_重复值","text":"联系人 苏弧叁，电话 104－3185－7047。再次核对，姓名 苏弧叁，号码 104－3185－7047。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-071","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000795－19880505－785X；银行卡号：0000－2718－3102－1434。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":49,"kind":"bank_card"}]}
+{"id":"panel-072","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00079519880505785X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-073","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在虚弧省幻幺市虚线区斜率路31号E栋7单元505室，仅供定位。","spans":[{"start":4,"end":28,"kind":"address"}]}
+{"id":"panel-074","split":"panel","scenario":"住址_混排","text":"配送地址：虚弧市幻幺区曲面工业园E座 16F-125室；收件人：苏弧叁。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-075","split":"panel","scenario":"住址_无标签","text":"虚弧省幻幺市虚线区斜率路31号E栋7单元505室，请先致电104－3185－7047。","spans":[{"start":0,"end":24,"kind":"address"},{"start":29,"end":42,"kind":"phone"}]}
+{"id":"panel-076","split":"panel","scenario":"同句_双人双号","text":"联系人 Xanovi Qaeryn，电话 104－3185－7047。紧急联系人：褚沐玖，手机：114 8094 3104。","spans":[{"start":4,"end":17,"kind":"name"},{"start":21,"end":34,"kind":"phone"},{"start":41,"end":44,"kind":"name"},{"start":48,"end":61,"kind":"phone"}]}
+{"id":"panel-077","split":"panel","scenario":"混合_换行","text":"姓名：苏弧叁\n地址：虚弧市幻幺区曲面工业园E座 16F-125室\n身份证号：000795－19880505－785X\n银行卡：0000－2718－3102－1434\n电话：104－3185－7047","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":82,"kind":"bank_card"},{"start":86,"end":99,"kind":"phone"}]}
+{"id":"panel-078","split":"panel","scenario":"负例_订单号","text":"订单编号：10688573045，配送批次 02-15，请按时送达。","spans":[]}
+{"id":"panel-079","split":"panel","scenario":"负例_说明","text":"第 5 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-080","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1115，手机 105****2205，剩余 26 个名额。","spans":[]}
+{"id":"panel-081","split":"panel","scenario":"登记_多字段","text":"候选人：褚沐玖；联系电话：105  3202  7078；证件号码：000796  19890606  7865。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":28,"kind":"phone"},{"start":34,"end":56,"kind":"id_card"}]}
+{"id":"panel-082","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000  2718  3173  1507，登记批次：DEMO-16。","spans":[{"start":5,"end":27,"kind":"bank_card"}]}
+{"id":"panel-083","split":"panel","scenario":"姓名_外文","text":"外文姓名：Rinque Vey-Orna.","spans":[{"start":5,"end":20,"kind":"name"}]}
+{"id":"panel-084","split":"panel","scenario":"姓名_中文对话","text":"我是褚沐玖，目前在岗。","spans":[{"start":2,"end":5,"kind":"name"}]}
+{"id":"panel-085","split":"panel","scenario":"中国区号_变体","text":"联系号码 0086-105  3202  7078，请在周内致电。","spans":[{"start":5,"end":25,"kind":"phone"}]}
+{"id":"panel-086","split":"panel","scenario":"回填_重复值","text":"联系人 褚沐玖，电话 105  3202  7078。再次核对，姓名 褚沐玖，号码 105  3202  7078。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":26,"kind":"phone"},{"start":35,"end":38,"kind":"name"},{"start":42,"end":57,"kind":"phone"}]}
+{"id":"panel-087","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000796  19890606  7865；银行卡号：0000  2718  3173  1507。","spans":[{"start":4,"end":26,"kind":"id_card"},{"start":32,"end":54,"kind":"bank_card"}]}
+{"id":"panel-088","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000796198906067865，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-089","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在棱零省弧零市虚线区斜率路32号F栋8单元506室，仅供定位。","spans":[{"start":4,"end":28,"kind":"address"}]}
+{"id":"panel-090","split":"panel","scenario":"住址_混排","text":"配送地址：棱零市弧零区曲面工业园F座 17F-126室；收件人：褚沐玖。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-091","split":"panel","scenario":"住址_无标签","text":"棱零省弧零市虚线区斜率路32号F栋8单元506室，请先致电105  3202  7078。","spans":[{"start":0,"end":24,"kind":"address"},{"start":29,"end":44,"kind":"phone"}]}
+{"id":"panel-092","split":"panel","scenario":"同句_双人双号","text":"联系人 Rinque Vey-Orna，电话 105  3202  7078。紧急联系人：慕容默幺，手机：115 8095 3105。","spans":[{"start":4,"end":19,"kind":"name"},{"start":23,"end":38,"kind":"phone"},{"start":45,"end":49,"kind":"name"},{"start":53,"end":66,"kind":"phone"}]}
+{"id":"panel-093","split":"panel","scenario":"混合_换行","text":"姓名：褚沐玖\n地址：棱零市弧零区曲面工业园F座 17F-126室\n身份证号：000796  19890606  7865\n银行卡：0000  2718  3173  1507\n电话：105  3202  7078","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":60,"kind":"id_card"},{"start":65,"end":87,"kind":"bank_card"},{"start":91,"end":106,"kind":"phone"}]}
+{"id":"panel-094","split":"panel","scenario":"负例_订单号","text":"订单编号：10788573046，配送批次 02-16，请按时送达。","spans":[]}
+{"id":"panel-095","split":"panel","scenario":"负例_说明","text":"第 6 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-096","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1116，手机 106****2206，剩余 25 个名额。","spans":[]}
+{"id":"panel-097","split":"panel","scenario":"登记_多字段","text":"候选人：慕容默幺；联系电话：１０６ ３２１９ ７１０９；证件号码：０００７９７ １９９００７０７ ７８７Ｘ。","spans":[{"start":4,"end":8,"kind":"name"},{"start":14,"end":27,"kind":"phone"},{"start":33,"end":53,"kind":"id_card"}]}
+{"id":"panel-098","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 ００００ ２７１８ ３２４４ １５８０ ６１２，登记批次：DEMO-17。","spans":[{"start":5,"end":28,"kind":"bank_card"}]}
+{"id":"panel-099","split":"panel","scenario":"姓名_外文","text":"Applicant: Sivone Toxel.","spans":[{"start":11,"end":23,"kind":"name"}]}
+{"id":"panel-100","split":"panel","scenario":"姓名_中文对话","text":"紧急联系人：慕容默幺（晚班）。","spans":[{"start":6,"end":10,"kind":"name"}]}
+{"id":"panel-101","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86-１０６ ３２１９ ７１０９，请在周内致电。","spans":[{"start":5,"end":22,"kind":"phone"}]}
+{"id":"panel-102","split":"panel","scenario":"回填_重复值","text":"联系人 慕容默幺，电话 １０６ ３２１９ ７１０９。再次核对，姓名 慕容默幺，号码 １０６ ３２１９ ７１０９。","spans":[{"start":4,"end":8,"kind":"name"},{"start":12,"end":25,"kind":"phone"},{"start":34,"end":38,"kind":"name"},{"start":42,"end":55,"kind":"phone"}]}
+{"id":"panel-103","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：０００７９７ １９９００７０７ ７８７Ｘ；银行卡号：００００ ２７１８ ３２４４ １５８０ ６１２。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":53,"kind":"bank_card"}]}
+{"id":"panel-104","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00079719900707787X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-105","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在墨幺省幺楔市虚线区斜率路33号G栋9单元507室，仅供定位。","spans":[{"start":4,"end":28,"kind":"address"}]}
+{"id":"panel-106","split":"panel","scenario":"住址_混排","text":"配送地址：墨幺市幺楔区曲面工业园G座 18F-127室；收件人：慕容默幺。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":36,"kind":"name"}]}
+{"id":"panel-107","split":"panel","scenario":"住址_无标签","text":"墨幺省幺楔市虚线区斜率路33号G栋9单元507室，请先致电１０６ ３２１９ ７１０９。","spans":[{"start":0,"end":24,"kind":"address"},{"start":29,"end":42,"kind":"phone"}]}
+{"id":"panel-108","split":"panel","scenario":"同句_双人双号","text":"联系人 Sivone Toxel，电话 １０６ ３２１９ ７１０９。紧急联系人：欧阳云弦，手机：116 8096 3106。","spans":[{"start":4,"end":16,"kind":"name"},{"start":20,"end":33,"kind":"phone"},{"start":40,"end":44,"kind":"name"},{"start":48,"end":61,"kind":"phone"}]}
+{"id":"panel-109","split":"panel","scenario":"混合_换行","text":"姓名：慕容默幺\n地址：墨幺市幺楔区曲面工业园G座 18F-127室\n身份证号：０００７９７ １９９００７０７ ７８７Ｘ\n银行卡：００００ ２７１８ ３２４４ １５８０ ６１２\n电话：１０６ ３２１９ ７１０９","spans":[{"start":3,"end":7,"kind":"name"},{"start":11,"end":33,"kind":"address"},{"start":39,"end":59,"kind":"id_card"},{"start":64,"end":87,"kind":"bank_card"},{"start":91,"end":104,"kind":"phone"}]}
+{"id":"panel-110","split":"panel","scenario":"负例_订单号","text":"订单编号：10888573047，配送批次 02-17，请按时送达。","spans":[]}
+{"id":"panel-111","split":"panel","scenario":"负例_说明","text":"第 7 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-112","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1117，手机 107****2207，剩余 24 个名额。","spans":[]}
+{"id":"panel-113","split":"panel","scenario":"登记_多字段","text":"候选人：欧阳云弦；联系电话：107–3236–7140；证件号码：000798–19910808–7887。","spans":[{"start":4,"end":8,"kind":"name"},{"start":14,"end":27,"kind":"phone"},{"start":33,"end":53,"kind":"id_card"}]}
+{"id":"panel-114","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000–2718–3315–1653–91，登记批次：DEMO-18。","spans":[{"start":5,"end":27,"kind":"bank_card"}]}
+{"id":"panel-115","split":"panel","scenario":"姓名_外文","text":"I am Kavoriz Ulenvo.","spans":[{"start":5,"end":19,"kind":"name"}]}
+{"id":"panel-116","split":"panel","scenario":"姓名_中文对话","text":"报名人是欧阳云弦。","spans":[{"start":4,"end":8,"kind":"name"}]}
+{"id":"panel-117","split":"panel","scenario":"中国区号_变体","text":"联系号码 86 107–3236–7140，请在周内致电。","spans":[{"start":5,"end":21,"kind":"phone"}]}
+{"id":"panel-118","split":"panel","scenario":"回填_重复值","text":"联系人 欧阳云弦，电话 107–3236–7140。再次核对，姓名 欧阳云弦，号码 107–3236–7140。","spans":[{"start":4,"end":8,"kind":"name"},{"start":12,"end":25,"kind":"phone"},{"start":34,"end":38,"kind":"name"},{"start":42,"end":55,"kind":"phone"}]}
+{"id":"panel-119","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000798–19910808–7887；银行卡号：0000–2718–3315–1653–91。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":52,"kind":"bank_card"}]}
+{"id":"panel-120","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000798199108087887，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-121","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在零轴省栖幺市虚线区斜率路34号H栋10单元508室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-122","split":"panel","scenario":"住址_混排","text":"配送地址：零轴市栖幺区曲面工业园H座 19F-128室；收件人：欧阳云弦。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":36,"kind":"name"}]}
+{"id":"panel-123","split":"panel","scenario":"住址_无标签","text":"零轴省栖幺市虚线区斜率路34号H栋10单元508室，请先致电107–3236–7140。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":43,"kind":"phone"}]}
+{"id":"panel-124","split":"panel","scenario":"同句_双人双号","text":"联系人 Kavoriz Ulenvo，电话 107–3236–7140。紧急联系人：何棱零，手机：117 8097 3107。","spans":[{"start":4,"end":18,"kind":"name"},{"start":22,"end":35,"kind":"phone"},{"start":42,"end":45,"kind":"name"},{"start":49,"end":62,"kind":"phone"}]}
+{"id":"panel-125","split":"panel","scenario":"混合_换行","text":"姓名：欧阳云弦\n地址：零轴市栖幺区曲面工业园H座 19F-128室\n身份证号：000798–19910808–7887\n银行卡：0000–2718–3315–1653–91\n电话：107–3236–7140","spans":[{"start":3,"end":7,"kind":"name"},{"start":11,"end":33,"kind":"address"},{"start":39,"end":59,"kind":"id_card"},{"start":64,"end":86,"kind":"bank_card"},{"start":90,"end":103,"kind":"phone"}]}
+{"id":"panel-126","split":"panel","scenario":"负例_订单号","text":"订单编号：10988573048，配送批次 02-18，请按时送达。","spans":[]}
+{"id":"panel-127","split":"panel","scenario":"负例_说明","text":"第 8 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-128","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1118，手机 108****2208，剩余 23 个名额。","spans":[]}
+{"id":"panel-129","split":"panel","scenario":"登记_多字段","text":"候选人：何棱零；联系电话：10832537171；证件号码：00079919920909789X。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":24,"kind":"phone"},{"start":30,"end":48,"kind":"id_card"}]}
+{"id":"panel-130","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000271833861726，登记批次：DEMO-19。","spans":[{"start":5,"end":21,"kind":"bank_card"}]}
+{"id":"panel-131","split":"panel","scenario":"姓名_外文","text":"Name: Évori Lumexo.","spans":[{"start":6,"end":18,"kind":"name"}]}
+{"id":"panel-132","split":"panel","scenario":"姓名_中文对话","text":"你好，我叫何棱零，请回电。","spans":[{"start":5,"end":8,"kind":"name"}]}
+{"id":"panel-133","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86 10832537171，请在周内致电。","spans":[{"start":5,"end":20,"kind":"phone"}]}
+{"id":"panel-134","split":"panel","scenario":"回填_重复值","text":"联系人 何棱零，电话 10832537171。再次核对，姓名 何棱零，号码 10832537171。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":22,"kind":"phone"},{"start":31,"end":34,"kind":"name"},{"start":38,"end":49,"kind":"phone"}]}
+{"id":"panel-135","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：00079919920909789X；银行卡号：0000271833861726。","spans":[{"start":4,"end":22,"kind":"id_card"},{"start":28,"end":44,"kind":"bank_card"}]}
+{"id":"panel-136","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00079919920909789X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-137","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在弧幺省弦柒市虚线区斜率路35号I栋11单元509室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-138","split":"panel","scenario":"住址_混排","text":"配送地址：弧幺市弦柒区曲面工业园I座 20F-129室；收件人：何棱零。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-139","split":"panel","scenario":"住址_无标签","text":"弧幺省弦柒市虚线区斜率路35号I栋11单元509室，请先致电10832537171。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":41,"kind":"phone"}]}
+{"id":"panel-140","split":"panel","scenario":"同句_双人双号","text":"联系人 Évori Lumexo，电话 10832537171。紧急联系人：孟弧陆，手机：118 8098 3108。","spans":[{"start":4,"end":16,"kind":"name"},{"start":20,"end":31,"kind":"phone"},{"start":38,"end":41,"kind":"name"},{"start":45,"end":58,"kind":"phone"}]}
+{"id":"panel-141","split":"panel","scenario":"混合_换行","text":"姓名：何棱零\n地址：弧幺市弦柒区曲面工业园I座 20F-129室\n身份证号：00079919920909789X\n银行卡：0000271833861726\n电话：10832537171","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":56,"kind":"id_card"},{"start":61,"end":77,"kind":"bank_card"},{"start":81,"end":92,"kind":"phone"}]}
+{"id":"panel-142","split":"panel","scenario":"负例_订单号","text":"订单编号：11088573049，配送批次 02-19，请按时送达。","spans":[]}
+{"id":"panel-143","split":"panel","scenario":"负例_说明","text":"第 9 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-144","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1119，手机 109****2209，剩余 22 个名额。","spans":[]}
+{"id":"panel-145","split":"panel","scenario":"登记_多字段","text":"候选人：孟弧陆；联系电话：109 3270 7202；证件号码：000800 19931010 7909。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-146","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000 2718 3457 1799，登记批次：DEMO-20。","spans":[{"start":5,"end":24,"kind":"bank_card"}]}
+{"id":"panel-147","split":"panel","scenario":"姓名_外文","text":"外文姓名：Woväli Volqen.","spans":[{"start":5,"end":18,"kind":"name"}]}
+{"id":"panel-148","split":"panel","scenario":"姓名_中文对话","text":"我是孟弧陆，目前在岗。","spans":[{"start":2,"end":5,"kind":"name"}]}
+{"id":"panel-149","split":"panel","scenario":"中国区号_变体","text":"联系号码 0086-109 3270 7202，请在周内致电。","spans":[{"start":5,"end":23,"kind":"phone"}]}
+{"id":"panel-150","split":"panel","scenario":"回填_重复值","text":"联系人 孟弧陆，电话 109 3270 7202。再次核对，姓名 孟弧陆，号码 109 3270 7202。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-151","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000800 19931010 7909；银行卡号：0000 2718 3457 1799。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":49,"kind":"bank_card"}]}
+{"id":"panel-152","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000800199310107909，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-153","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在幻幺省叠幺市虚线区斜率路36号J栋12单元510室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-154","split":"panel","scenario":"住址_混排","text":"配送地址：幻幺市叠幺区曲面工业园J座 21F-130室；收件人：孟弧陆。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-155","split":"panel","scenario":"住址_无标签","text":"幻幺省叠幺市虚线区斜率路36号J栋12单元510室，请先致电109 3270 7202。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":43,"kind":"phone"}]}
+{"id":"panel-156","split":"panel","scenario":"同句_双人双号","text":"联系人 Woväli Volqen，电话 109 3270 7202。紧急联系人：谭禾柒，手机：119 8099 3109。","spans":[{"start":4,"end":17,"kind":"name"},{"start":21,"end":34,"kind":"phone"},{"start":41,"end":44,"kind":"name"},{"start":48,"end":61,"kind":"phone"}]}
+{"id":"panel-157","split":"panel","scenario":"混合_换行","text":"姓名：孟弧陆\n地址：幻幺市叠幺区曲面工业园J座 21F-130室\n身份证号：000800 19931010 7909\n银行卡：0000 2718 3457 1799\n电话：109 3270 7202","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":82,"kind":"bank_card"},{"start":86,"end":99,"kind":"phone"}]}
+{"id":"panel-158","split":"panel","scenario":"负例_订单号","text":"订单编号：11188573050，配送批次 02-20，请按时送达。","spans":[]}
+{"id":"panel-159","split":"panel","scenario":"负例_说明","text":"第 10 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-160","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1120，手机 100****2210，剩余 21 个名额。","spans":[]}
+{"id":"panel-161","split":"panel","scenario":"登记_多字段","text":"候选人：谭禾柒；联系电话：110-3287-7233；证件号码：000801-19941111-791X。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-162","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000-2718-3528-1872-612，登记批次：DEMO-21。","spans":[{"start":5,"end":28,"kind":"bank_card"}]}
+{"id":"panel-163","split":"panel","scenario":"姓名_外文","text":"Applicant: Pryvaxei Kylovar.","spans":[{"start":11,"end":27,"kind":"name"}]}
+{"id":"panel-164","split":"panel","scenario":"姓名_中文对话","text":"紧急联系人：谭禾柒（晚班）。","spans":[{"start":6,"end":9,"kind":"name"}]}
+{"id":"panel-165","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86-110-3287-7233，请在周内致电。","spans":[{"start":5,"end":22,"kind":"phone"}]}
+{"id":"panel-166","split":"panel","scenario":"回填_重复值","text":"联系人 谭禾柒，电话 110-3287-7233。再次核对，姓名 谭禾柒，号码 110-3287-7233。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-167","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000801-19941111-791X；银行卡号：0000-2718-3528-1872-612。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":53,"kind":"bank_card"}]}
+{"id":"panel-168","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00080119941111791X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-169","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在弧零省弧玖市虚线区斜率路37号K栋13单元511室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-170","split":"panel","scenario":"住址_混排","text":"配送地址：弧零市弧玖区曲面工业园K座 22F-131室；收件人：谭禾柒。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-171","split":"panel","scenario":"住址_无标签","text":"弧零省弧玖市虚线区斜率路37号K栋13单元511室，请先致电110-3287-7233。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":43,"kind":"phone"}]}
+{"id":"panel-172","split":"panel","scenario":"同句_双人双号","text":"联系人 Pryvaxei Kylovar，电话 110-3287-7233。紧急联系人：秦焰幺，手机：110 8090 3110。","spans":[{"start":4,"end":20,"kind":"name"},{"start":24,"end":37,"kind":"phone"},{"start":44,"end":47,"kind":"name"},{"start":51,"end":64,"kind":"phone"}]}
+{"id":"panel-173","split":"panel","scenario":"混合_换行","text":"姓名：谭禾柒\n地址：弧零市弧玖区曲面工业园K座 22F-131室\n身份证号：000801-19941111-791X\n银行卡：0000-2718-3528-1872-612\n电话：110-3287-7233","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":86,"kind":"bank_card"},{"start":90,"end":103,"kind":"phone"}]}
+{"id":"panel-174","split":"panel","scenario":"负例_订单号","text":"订单编号：11288573051，配送批次 02-21，请按时送达。","spans":[]}
+{"id":"panel-175","split":"panel","scenario":"负例_说明","text":"第 11 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-176","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1121，手机 101****2211，剩余 20 个名额。","spans":[]}
+{"id":"panel-177","split":"panel","scenario":"登记_多字段","text":"候选人：秦焰幺；联系电话：１１１‐３３０４‐７２６４；证件号码：０００８０２‐１９９５１２１２‐７９２１。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-178","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 ００００‐２７１８‐３５９９‐１９４５‐９１，登记批次：DEMO-22。","spans":[{"start":5,"end":27,"kind":"bank_card"}]}
+{"id":"panel-179","split":"panel","scenario":"姓名_外文","text":"I am Joquiv Lunexa.","spans":[{"start":5,"end":18,"kind":"name"}]}
+{"id":"panel-180","split":"panel","scenario":"姓名_中文对话","text":"报名人是秦焰幺。","spans":[{"start":4,"end":7,"kind":"name"}]}
+{"id":"panel-181","split":"panel","scenario":"中国区号_变体","text":"联系号码 86 １１１‐３３０４‐７２６４，请在周内致电。","spans":[{"start":5,"end":21,"kind":"phone"}]}
+{"id":"panel-182","split":"panel","scenario":"回填_重复值","text":"联系人 秦焰幺，电话 １１１‐３３０４‐７２６４。再次核对，姓名 秦焰幺，号码 １１１‐３３０４‐７２６４。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-183","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：０００８０２‐１９９５１２１２‐７９２１；银行卡号：００００‐２７１８‐３５９９‐１９４５‐９１。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":52,"kind":"bank_card"}]}
+{"id":"panel-184","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000802199512127921，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-185","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在幺楔省弦枢市虚线区斜率路38号L栋14单元512室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-186","split":"panel","scenario":"住址_混排","text":"配送地址：幺楔市弦枢区曲面工业园L座 23F-132室；收件人：秦焰幺。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-187","split":"panel","scenario":"住址_无标签","text":"幺楔省弦枢市虚线区斜率路38号L栋14单元512室，请先致电１１１‐３３０４‐７２６４。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":43,"kind":"phone"}]}
+{"id":"panel-188","split":"panel","scenario":"同句_双人双号","text":"联系人 Joquiv Lunexa，电话 １１１‐３３０４‐７２６４。紧急联系人：东方珞零，手机：111 8091 3111。","spans":[{"start":4,"end":17,"kind":"name"},{"start":21,"end":34,"kind":"phone"},{"start":41,"end":45,"kind":"name"},{"start":49,"end":62,"kind":"phone"}]}
+{"id":"panel-189","split":"panel","scenario":"混合_换行","text":"姓名：秦焰幺\n地址：幺楔市弦枢区曲面工业园L座 23F-132室\n身份证号：０００８０２‐１９９５１２１２‐７９２１\n银行卡：００００‐２７１８‐３５９９‐１９４５‐９１\n电话：１１１‐３３０４‐７２６４","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":85,"kind":"bank_card"},{"start":89,"end":102,"kind":"phone"}]}
+{"id":"panel-190","split":"panel","scenario":"负例_订单号","text":"订单编号：11388573052，配送批次 02-22，请按时送达。","spans":[]}
+{"id":"panel-191","split":"panel","scenario":"负例_说明","text":"第 12 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-192","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1122，手机 102****2212，剩余 19 个名额。","spans":[]}
+{"id":"panel-193","split":"panel","scenario":"登记_多字段","text":"候选人：东方珞零；联系电话：112－3321－7295；证件号码：000803－19960113－793X。","spans":[{"start":4,"end":8,"kind":"name"},{"start":14,"end":27,"kind":"phone"},{"start":33,"end":53,"kind":"id_card"}]}
+{"id":"panel-194","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000－2718－3670－2018，登记批次：DEMO-23。","spans":[{"start":5,"end":24,"kind":"bank_card"}]}
+{"id":"panel-195","split":"panel","scenario":"姓名_外文","text":"Name: Vexon Halvexi.","spans":[{"start":6,"end":19,"kind":"name"}]}
+{"id":"panel-196","split":"panel","scenario":"姓名_中文对话","text":"你好，我叫东方珞零，请回电。","spans":[{"start":5,"end":9,"kind":"name"}]}
+{"id":"panel-197","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86 112－3321－7295，请在周内致电。","spans":[{"start":5,"end":22,"kind":"phone"}]}
+{"id":"panel-198","split":"panel","scenario":"回填_重复值","text":"联系人 东方珞零，电话 112－3321－7295。再次核对，姓名 东方珞零，号码 112－3321－7295。","spans":[{"start":4,"end":8,"kind":"name"},{"start":12,"end":25,"kind":"phone"},{"start":34,"end":38,"kind":"name"},{"start":42,"end":55,"kind":"phone"}]}
+{"id":"panel-199","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000803－19960113－793X；银行卡号：0000－2718－3670－2018。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":49,"kind":"bank_card"}]}
+{"id":"panel-200","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00080319960113793X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-201","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在栖幺省烁幺市虚线区斜率路39号M栋15单元513室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-202","split":"panel","scenario":"住址_混排","text":"配送地址：栖幺市烁幺区曲面工业园M座 24F-133室；收件人：东方珞零。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":36,"kind":"name"}]}
+{"id":"panel-203","split":"panel","scenario":"住址_无标签","text":"栖幺省烁幺市虚线区斜率路39号M栋15单元513室，请先致电112－3321－7295。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":43,"kind":"phone"}]}
+{"id":"panel-204","split":"panel","scenario":"同句_双人双号","text":"联系人 Vexon Halvexi，电话 112－3321－7295。紧急联系人：南宫弦柒，手机：112 8092 3112。","spans":[{"start":4,"end":17,"kind":"name"},{"start":21,"end":34,"kind":"phone"},{"start":41,"end":45,"kind":"name"},{"start":49,"end":62,"kind":"phone"}]}
+{"id":"panel-205","split":"panel","scenario":"混合_换行","text":"姓名：东方珞零\n地址：栖幺市烁幺区曲面工业园M座 24F-133室\n身份证号：000803－19960113－793X\n银行卡：0000－2718－3670－2018\n电话：112－3321－7295","spans":[{"start":3,"end":7,"kind":"name"},{"start":11,"end":33,"kind":"address"},{"start":39,"end":59,"kind":"id_card"},{"start":64,"end":83,"kind":"bank_card"},{"start":87,"end":100,"kind":"phone"}]}
+{"id":"panel-206","split":"panel","scenario":"负例_订单号","text":"订单编号：11488573053，配送批次 02-23，请按时送达。","spans":[]}
+{"id":"panel-207","split":"panel","scenario":"负例_说明","text":"第 13 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-208","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1123，手机 103****2213，剩余 18 个名额。","spans":[]}
+{"id":"panel-209","split":"panel","scenario":"登记_多字段","text":"候选人：南宫弦柒；联系电话：113  3338  7326；证件号码：000804  19970214  7943。","spans":[{"start":4,"end":8,"kind":"name"},{"start":14,"end":29,"kind":"phone"},{"start":35,"end":57,"kind":"id_card"}]}
+{"id":"panel-210","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000  2718  3741  2091，登记批次：DEMO-24。","spans":[{"start":5,"end":27,"kind":"bank_card"}]}
+{"id":"panel-211","split":"panel","scenario":"姓名_外文","text":"外文姓名：Oxelvii Revu.","spans":[{"start":5,"end":17,"kind":"name"}]}
+{"id":"panel-212","split":"panel","scenario":"姓名_中文对话","text":"我是南宫弦柒，目前在岗。","spans":[{"start":2,"end":6,"kind":"name"}]}
+{"id":"panel-213","split":"panel","scenario":"中国区号_变体","text":"联系号码 0086-113  3338  7326，请在周内致电。","spans":[{"start":5,"end":25,"kind":"phone"}]}
+{"id":"panel-214","split":"panel","scenario":"回填_重复值","text":"联系人 南宫弦柒，电话 113  3338  7326。再次核对，姓名 南宫弦柒，号码 113  3338  7326。","spans":[{"start":4,"end":8,"kind":"name"},{"start":12,"end":27,"kind":"phone"},{"start":36,"end":40,"kind":"name"},{"start":44,"end":59,"kind":"phone"}]}
+{"id":"panel-215","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000804  19970214  7943；银行卡号：0000  2718  3741  2091。","spans":[{"start":4,"end":26,"kind":"id_card"},{"start":32,"end":54,"kind":"bank_card"}]}
+{"id":"panel-216","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000804199702147943，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-217","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在弦柒省星幺市虚线区斜率路40号N栋16单元514室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-218","split":"panel","scenario":"住址_混排","text":"配送地址：弦柒市星幺区曲面工业园N座 25F-134室；收件人：南宫弦柒。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":36,"kind":"name"}]}
+{"id":"panel-219","split":"panel","scenario":"住址_无标签","text":"弦柒省星幺市虚线区斜率路40号N栋16单元514室，请先致电113  3338  7326。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":45,"kind":"phone"}]}
+{"id":"panel-220","split":"panel","scenario":"同句_双人双号","text":"联系人 Oxelvii Revu，电话 113  3338  7326。紧急联系人：徐砾幺，手机：113 8093 3113。","spans":[{"start":4,"end":16,"kind":"name"},{"start":20,"end":35,"kind":"phone"},{"start":42,"end":45,"kind":"name"},{"start":49,"end":62,"kind":"phone"}]}
+{"id":"panel-221","split":"panel","scenario":"混合_换行","text":"姓名：南宫弦柒\n地址：弦柒市星幺区曲面工业园N座 25F-134室\n身份证号：000804  19970214  7943\n银行卡：0000  2718  3741  2091\n电话：113  3338  7326","spans":[{"start":3,"end":7,"kind":"name"},{"start":11,"end":33,"kind":"address"},{"start":39,"end":61,"kind":"id_card"},{"start":66,"end":88,"kind":"bank_card"},{"start":92,"end":107,"kind":"phone"}]}
+{"id":"panel-222","split":"panel","scenario":"负例_订单号","text":"订单编号：11588573054，配送批次 02-24，请按时送达。","spans":[]}
+{"id":"panel-223","split":"panel","scenario":"负例_说明","text":"第 14 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-224","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1124，手机 104****2214，剩余 17 个名额。","spans":[]}
+{"id":"panel-225","split":"panel","scenario":"登记_多字段","text":"候选人：徐砾幺；联系电话：114 3355 7357；证件号码：000805 19980315 795X。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-226","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000 2718 3812 2164 612，登记批次：DEMO-25。","spans":[{"start":5,"end":28,"kind":"bank_card"}]}
+{"id":"panel-227","split":"panel","scenario":"姓名_外文","text":"Applicant: Nuvori Quixo.","spans":[{"start":11,"end":23,"kind":"name"}]}
+{"id":"panel-228","split":"panel","scenario":"姓名_中文对话","text":"紧急联系人：徐砾幺（晚班）。","spans":[{"start":6,"end":9,"kind":"name"}]}
+{"id":"panel-229","split":"panel","scenario":"中国区号_变体","text":"联系号码 +86-114 3355 7357，请在周内致电。","spans":[{"start":5,"end":22,"kind":"phone"}]}
+{"id":"panel-230","split":"panel","scenario":"回填_重复值","text":"联系人 徐砾幺，电话 114 3355 7357。再次核对，姓名 徐砾幺，号码 114 3355 7357。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-231","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000805 19980315 795X；银行卡号：0000 2718 3812 2164 612。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":53,"kind":"bank_card"}]}
+{"id":"panel-232","split":"panel","scenario":"证件号_连续数字","text":"证件号码：00080519980315795X，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-233","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在叠幺省幺环市虚线区斜率路41号O栋17单元515室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-234","split":"panel","scenario":"住址_混排","text":"配送地址：叠幺市幺环区曲面工业园O座 26F-135室；收件人：徐砾幺。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-235","split":"panel","scenario":"住址_无标签","text":"叠幺省幺环市虚线区斜率路41号O栋17单元515室，请先致电114 3355 7357。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":43,"kind":"phone"}]}
+{"id":"panel-236","split":"panel","scenario":"同句_双人双号","text":"联系人 Nuvori Quixo，电话 114 3355 7357。紧急联系人：袁弧柒，手机：114 8094 3114。","spans":[{"start":4,"end":16,"kind":"name"},{"start":20,"end":33,"kind":"phone"},{"start":40,"end":43,"kind":"name"},{"start":47,"end":60,"kind":"phone"}]}
+{"id":"panel-237","split":"panel","scenario":"混合_换行","text":"姓名：徐砾幺\n地址：叠幺市幺环区曲面工业园O座 26F-135室\n身份证号：000805 19980315 795X\n银行卡：0000 2718 3812 2164 612\n电话：114 3355 7357","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":86,"kind":"bank_card"},{"start":90,"end":103,"kind":"phone"}]}
+{"id":"panel-238","split":"panel","scenario":"负例_订单号","text":"订单编号：11688573055，配送批次 02-25，请按时送达。","spans":[]}
+{"id":"panel-239","split":"panel","scenario":"负例_说明","text":"第 15 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-240","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1125，手机 105****2215，剩余 16 个名额。","spans":[]}
+{"id":"panel-241","split":"panel","scenario":"登记_多字段","text":"候选人：袁弧柒；联系电话：115–3372–7388；证件号码：000806–19990416–7965。","spans":[{"start":4,"end":7,"kind":"name"},{"start":13,"end":26,"kind":"phone"},{"start":32,"end":52,"kind":"id_card"}]}
+{"id":"panel-242","split":"panel","scenario":"卡号_对照编号","text":"收款卡号 0000–2718–3883–2237–91，登记批次：DEMO-26。","spans":[{"start":5,"end":27,"kind":"bank_card"}]}
+{"id":"panel-243","split":"panel","scenario":"姓名_外文","text":"I am Luviona Qelvio.","spans":[{"start":5,"end":19,"kind":"name"}]}
+{"id":"panel-244","split":"panel","scenario":"姓名_中文对话","text":"报名人是袁弧柒。","spans":[{"start":4,"end":7,"kind":"name"}]}
+{"id":"panel-245","split":"panel","scenario":"中国区号_变体","text":"联系号码 86 115–3372–7388，请在周内致电。","spans":[{"start":5,"end":21,"kind":"phone"}]}
+{"id":"panel-246","split":"panel","scenario":"回填_重复值","text":"联系人 袁弧柒，电话 115–3372–7388。再次核对，姓名 袁弧柒，号码 115–3372–7388。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"},{"start":33,"end":36,"kind":"name"},{"start":40,"end":53,"kind":"phone"}]}
+{"id":"panel-247","split":"panel","scenario":"证件号_银行卡混合","text":"身份证：000806–19990416–7965；银行卡号：0000–2718–3883–2237–91。","spans":[{"start":4,"end":24,"kind":"id_card"},{"start":30,"end":52,"kind":"bank_card"}]}
+{"id":"panel-248","split":"panel","scenario":"证件号_连续数字","text":"证件号码：000806199904167965，校验另计。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"panel-249","split":"panel","scenario":"住址_拉丁字母数字","text":"本人住在弧玖省虚弧市虚线区斜率路42号P栋18单元516室，仅供定位。","spans":[{"start":4,"end":29,"kind":"address"}]}
+{"id":"panel-250","split":"panel","scenario":"住址_混排","text":"配送地址：弧玖市虚弧区曲面工业园P座 27F-136室；收件人：袁弧柒。","spans":[{"start":5,"end":27,"kind":"address"},{"start":32,"end":35,"kind":"name"}]}
+{"id":"panel-251","split":"panel","scenario":"住址_无标签","text":"弧玖省虚弧市虚线区斜率路42号P栋18单元516室，请先致电115–3372–7388。","spans":[{"start":0,"end":25,"kind":"address"},{"start":30,"end":43,"kind":"phone"}]}
+{"id":"panel-252","split":"panel","scenario":"同句_双人双号","text":"联系人 Luviona Qelvio，电话 115–3372–7388。紧急联系人：王弧零，手机：115 8095 3115。","spans":[{"start":4,"end":18,"kind":"name"},{"start":22,"end":35,"kind":"phone"},{"start":42,"end":45,"kind":"name"},{"start":49,"end":62,"kind":"phone"}]}
+{"id":"panel-253","split":"panel","scenario":"混合_换行","text":"姓名：袁弧柒\n地址：弧玖市虚弧区曲面工业园P座 27F-136室\n身份证号：000806–19990416–7965\n银行卡：0000–2718–3883–2237–91\n电话：115–3372–7388","spans":[{"start":3,"end":6,"kind":"name"},{"start":10,"end":32,"kind":"address"},{"start":38,"end":58,"kind":"id_card"},{"start":63,"end":85,"kind":"bank_card"},{"start":89,"end":102,"kind":"phone"}]}
+{"id":"panel-254","split":"panel","scenario":"负例_订单号","text":"订单编号：11788573056，配送批次 02-26，请按时送达。","spans":[]}
+{"id":"panel-255","split":"panel","scenario":"负例_说明","text":"第 16 组：姓名待填写，手机号为空，请补全地址；仅收集必要信息。","spans":[]}
+{"id":"panel-256","split":"panel","scenario":"负例_掩码与计数","text":"银行卡尾号 1126，手机 106****2216，剩余 15 个名额。","spans":[]}
+{"id":"challenge-257","split":"challenge","scenario":"中文姓名_表单","text":"姓名：周弦幺；意向班次：早班。","spans":[{"start":3,"end":6,"kind":"name"}]}
+{"id":"challenge-258","split":"challenge","scenario":"中文姓名_会话","text":"你好，我叫沈弧柒，想了解一下排班。","spans":[{"start":5,"end":8,"kind":"name"}]}
+{"id":"challenge-259","split":"challenge","scenario":"中文姓名_复姓","text":"紧急联系人：欧阳弦零（仅用于演示）。","spans":[{"start":6,"end":10,"kind":"name"}]}
+{"id":"challenge-260","split":"challenge","scenario":"中文姓名_括号","text":"请联系杜棱玖（夜班协调员）确认。","spans":[{"start":3,"end":6,"kind":"name"}]}
+{"id":"challenge-261","split":"challenge","scenario":"外文姓名_空格","text":"Applicant name: Nuvarel Zenthivo. Availability: weekends.","spans":[{"start":16,"end":32,"kind":"name"}]}
+{"id":"challenge-262","split":"challenge","scenario":"外文姓名_连字符","text":"英文姓名：Vexali Toru-Nyven。","spans":[{"start":5,"end":22,"kind":"name"}]}
+{"id":"challenge-263","split":"challenge","scenario":"手机号_正常分组","text":"联系电话：107 3141 5926。","spans":[{"start":5,"end":18,"kind":"phone"}]}
+{"id":"challenge-264","split":"challenge","scenario":"手机号_连字符","text":"改用手机号 118-2718-2818 联系。","spans":[{"start":6,"end":19,"kind":"phone"}]}
+{"id":"challenge-265","split":"challenge","scenario":"手机号_连续数字","text":"回拨电话：10916180339，谢谢。","spans":[{"start":5,"end":16,"kind":"phone"}]}
+{"id":"challenge-266","split":"challenge","scenario":"身份证_连续数字","text":"身份证号：00012320010304017X。","spans":[{"start":5,"end":23,"kind":"id_card"}]}
+{"id":"challenge-267","split":"challenge","scenario":"身份证_空格","text":"身份证号码 000456 19991231 0082 已录入。","spans":[{"start":6,"end":26,"kind":"id_card"}]}
+{"id":"challenge-268","split":"challenge","scenario":"身份证_连字符","text":"证件类型：身份证；证件号码：000789-20120229-031X。","spans":[{"start":14,"end":34,"kind":"id_card"}]}
+{"id":"challenge-269","split":"challenge","scenario":"银行卡_空格","text":"银行卡号：0000 0000 3141 5926。","spans":[{"start":5,"end":24,"kind":"bank_card"}]}
+{"id":"challenge-270","split":"challenge","scenario":"银行卡_十九位","text":"收款银行卡：0000-0000-2718-2818-284。","spans":[{"start":6,"end":29,"kind":"bank_card"}]}
+{"id":"challenge-271","split":"challenge","scenario":"地址_混排","text":"详细地址：弧零省棱镜市虚轴区切线路17号B栋2单元603室。","spans":[{"start":5,"end":29,"kind":"address"}]}
+{"id":"challenge-272","split":"challenge","scenario":"地址_社区","text":"现住址：星幺市幂环区矩阵街道弦光小区3栋1208室；周末在家。","spans":[{"start":4,"end":25,"kind":"address"}]}
+{"id":"challenge-273","split":"challenge","scenario":"地址_园区","text":"请送到幺弦市穹零区微分路8号虚数产业园A座302室，放前台即可。","spans":[{"start":3,"end":25,"kind":"address"}]}
+{"id":"challenge-274","split":"challenge","scenario":"混合_姓名手机","text":"联系人：方轴叁，手机：106-1414-2135。","spans":[{"start":4,"end":7,"kind":"name"},{"start":11,"end":24,"kind":"phone"}]}
+{"id":"challenge-275","split":"challenge","scenario":"混合_地址姓名","text":"收货地址：棱零市弧幺区幻方巷6号9幢501室；收件人：陆弦捌。","spans":[{"start":5,"end":22,"kind":"address"},{"start":27,"end":30,"kind":"name"}]}
+{"id":"challenge-276","split":"challenge","scenario":"混合_身份银行卡","text":"身份证号：000321198811070204；银行卡号：0000000016180339。","spans":[{"start":5,"end":23,"kind":"id_card"},{"start":29,"end":45,"kind":"bank_card"}]}
+{"id":"challenge-277","split":"challenge","scenario":"负例_空字段","text":"姓名：待填写；手机号：暂无；身份证号：未提供。","spans":[]}
+{"id":"challenge-278","split":"challenge","scenario":"负例_业务流水","text":"批次号：20261224001，任务序号：A-024，要求次日回访。","spans":[]}
+{"id":"challenge-279","split":"challenge","scenario":"负例_地址说明","text":"请填详细地址，精确到楼栋和房间号。","spans":[]}
+{"id":"challenge-280","split":"challenge","scenario":"负例_掩码","text":"联系方式已隐去，仅显示手机尾号 5926，银行卡末四位 2818。","spans":[]}
