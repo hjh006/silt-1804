@@ -1,0 +1,93 @@
+services:
+  init:
+    image: python:3.12-slim
+    network_mode: none
+    command: ["python", "-B", "/init.py"]
+    volumes:
+      - ./bootstrap.py:/init.py:ro
+      - state:/state
+      - material:/material
+      - dbsecret:/dbsecret
+      - owner:/owner
+      - cachesecret:/cachesecret
+  db:
+    image: postgres:16
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    environment:
+      POSTGRES_USER: silt_owner
+      POSTGRES_DB: privacy
+      POSTGRES_PASSWORD_FILE: /owner/password
+    command: ["postgres","-c","log_statement=none","-c","log_min_error_statement=panic","-c","log_min_duration_statement=-1"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - owner:/owner:ro
+    networks: [private]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "silt_owner", "-d", "privacy"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+  migrate:
+    build: .
+    command: ["python","-B","migrate.py"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    networks: [private]
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - dbsecret:/dbsecret:ro
+      - owner:/owner:ro
+  cache:
+    image: valkey/valkey:9.2.2
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    command: ["valkey-server", "/cachesecret/valkey.conf"]
+    volumes:
+      - cachesecret:/cachesecret:ro
+    networks: [private]
+    healthcheck:
+      test: ["CMD-SHELL", 'VALKEYCLI_AUTH="$$(cat /cachesecret/password)" valkey-cli ping | grep -qx PONG']
+      interval: 3s
+      timeout: 3s
+      retries: 25
+  api:
+    build: .
+    restart: on-failure:3
+    ports: ["127.0.0.1:8134:8134"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: [/tmp]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      cache:
+        condition: service_healthy
+    volumes:
+      - dbsecret:/dbsecret:ro
+      - cachesecret:/cachesecret:ro
+      - state:/state
+      - material:/material
+    networks: [private, local]
+    healthcheck:
+      test: ["CMD","python","-B","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8134/api/v1/health',timeout=2)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+networks:
+  private:
+    internal: true
+  local: {}
+volumes:
+  dbsecret: {}
+  owner: {}
+  cachesecret: {}
+  state: {}
+  material: {}
+  pgdata: {}

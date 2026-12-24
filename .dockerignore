@@ -1,0 +1,12 @@
+*
+!wheels.lock
+!shield/
+!sdk/
+!docs/
+!tests/
+!serve.py
+!verify.py
+**/__pycache__/
+**/*.pyc
+!migrate.py
+!bootstrap.py
