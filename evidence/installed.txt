@@ -1,0 +1,1 @@
+Snapshot 2026-12-24T10:57:38.002579+00:00 pins 20 installed matched 20 active IDs in snapshot 0; not a current or OS/container scan

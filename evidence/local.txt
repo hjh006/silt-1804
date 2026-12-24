@@ -1,0 +1,132 @@
+Python 3.12.16 PyJWT 2.15.1
+SQLite 3.55.0
+PASS rotation rolled back before commit: no new marker, staged key, ledger row or audit row
+PASS live HTTP, OpenAPI snapshot, v1 JSON inputs, no-store
+PASS foreign issuer material rejected (independent security domains)
+PASS Tink RAW AES256-GCM: wrong binding, changed nonce and changed tag rejected
+PASS consent, JWT isolation, randomized AES-256-GCM, AAD binding, key v1 read after v2, denied/empty reasons audited
+PASS five roles x two foreign scopes, distinct reviewer, purpose/action/expiry, correction revocation, one-use race, burst alarm
+PASS SDK -> live vault -> approved restore; data, reason and sample fields absent in direct table reads
+PASS synthetic card and identity fields: approved reads and direct table checks
+PASS applicant subject binding, purpose/action/token approval, trace linkage, one-use subject download, local-only placeholders
+PASS reviewed correction closed once, fresh consent-scope approval for changed data, stale approval revoked
+PASS three non-delete request types, review, six signed mock outbox events and retry
+PASS time travel: minor 24h, custom 2d, rights overdue, conversation 30d, default 90d, withdrawal and rights deletion
+PASS signed audit: changed rows located 158/158, deletion checks 3/3 (incl. tail)
+PASS append-only guards and >6 month simulated survival
+PASS stored versions and chain reopened
+PASS restart with live old ciphertext, startup sweep deletes expired row and preserves audit (SQLite)
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 0.005s
+
+OK
+synthetic.jsonl sha256=476f0eafcf70836d22f047fbe080d5303f504e9bd42ed5cc33b9101f6020fbc2
+ALL
+rows=280 exact=280 round_trip=280 all_negative_false_rows=0/52 (0.00%)
+kind truth tp fp fn precision recall absent_row_fp
+phone 132 132 0 0 100.00% 100.00% 0/180 (0.00%)
+id_card 68 68 0 0 100.00% 100.00% 0/212 (0.00%)
+name 152 152 0 0 100.00% 100.00% 0/160 (0.00%)
+address 68 68 0 0 100.00% 100.00% 0/212 (0.00%)
+bank_card 51 51 0 0 100.00% 100.00% 0/229 (0.00%)
+CHALLENGE (included above)
+rows=24 exact=24 round_trip=24 all_negative_false_rows=0/4 (0.00%)
+kind truth tp fp fn precision recall absent_row_fp
+phone 4 4 0 0 100.00% 100.00% 0/20 (0.00%)
+id_card 4 4 0 0 100.00% 100.00% 0/20 (0.00%)
+name 8 8 0 0 100.00% 100.00% 0/16 (0.00%)
+address 4 4 0 0 100.00% 100.00% 0/20 (0.00%)
+bank_card 3 3 0 0 100.00% 100.00% 0/21 (0.00%)
+recall_thresholds PASS
+rows=24 exact=24 round_trip=24 all_negative_false_rows=0/4 (0.00%)
+kind truth tp fp fn precision recall absent_row_fp
+phone 10 10 0 0 100.00% 100.00% 0/15 (0.00%)
+id_card 6 6 0 0 100.00% 100.00% 0/18 (0.00%)
+name 13 13 0 0 100.00% 100.00% 0/11 (0.00%)
+address 5 5 0 0 100.00% 100.00% 0/19 (0.00%)
+bank_card 5 5 0 0 100.00% 100.00% 0/19 (0.00%)
+mask_edges.jsonl sha256=e667c6fb96b3f2814a0c016e8130d58c418bb4de99bc5e3d865054b661af3c78
+P01 truth=phone@3:16 FP=- FN=- restore=OK
+P02 truth=phone@4:21 FP=- FN=- restore=OK
+P03 truth=phone@3:16 FP=- FN=- restore=OK
+P04 truth=phone@5:18 FP=- FN=- restore=OK
+P05 truth=phone@3:16,phone@18:31 FP=- FN=- restore=OK
+P06 truth=phone@3:16,phone@19:32 FP=- FN=- restore=OK
+P07 truth=phone@3:21,phone@25:38 FP=- FN=- restore=OK
+I01 truth=id_card@5:22 FP=- FN=- restore=OK
+I02 truth=id_card@5:25 FP=- FN=- restore=OK
+I03 truth=id_card@9:29,bank_card@44:63 FP=- FN=- restore=OK
+I04 truth=id_card@4:24 FP=- FN=- restore=OK
+I05 truth=id_card@5:22 FP=- FN=- restore=OK
+B01 truth=bank_card@7:29 FP=- FN=- restore=OK
+B02 truth=bank_card@4:27 FP=- FN=- restore=OK
+B03 truth=bank_card@11:30,phone@33:46 FP=- FN=- restore=OK
+B04 truth=bank_card@3:28 FP=- FN=- restore=OK
+N01 truth=name@6:13 FP=- FN=- restore=OK
+N02 truth=name@4:9,name@15:18 FP=- FN=- restore=OK
+N03 truth=name@3:6,name@7:10 FP=- FN=- restore=OK
+N04 truth=name@11:24 FP=- FN=- restore=OK
+N05 truth=name@3:6,phone@10:23 FP=- FN=- restore=OK
+N06 truth=name@16:32 FP=- FN=- restore=OK
+N07 truth=name@4:20,name@25:28 FP=- FN=- restore=OK
+N08 truth=name@4:7,name@11:14 FP=- FN=- restore=OK
+A01 truth=address@3:17 FP=- FN=- restore=OK
+A02 truth=address@5:20,name@25:28 FP=- FN=- restore=OK
+A03 truth=address@9:30,phone@39:52 FP=- FN=- restore=OK
+A04 truth=address@2:13 FP=- FN=- restore=OK
+A05 truth=address@2:17 FP=- FN=- restore=OK
+A06 truth=address@3:19,phone@23:36 FP=- FN=- restore=OK
+A07 truth=address@9:25,name@40:53 FP=- FN=- restore=OK
+M01 truth=name@4:7,id_card@13:33,bank_card@37:56,phone@60:73,address@77:89 FP=- FN=- restore=OK
+X01 truth=- FP=- FN=- restore=OK
+X02 truth=- FP=- FN=- restore=OK
+X03 truth=- FP=- FN=- restore=OK
+X04 truth=- FP=- FN=- restore=OK
+X05 truth=- FP=- FN=- restore=OK
+X06 truth=- FP=- FN=- restore=OK
+X07 truth=- FP=- FN=- restore=OK
+X08 truth=- FP=- FN=- restore=OK
+X09 truth=- FP=- FN=- restore=OK
+X10 truth=- FP=- FN=- restore=OK
+X11 truth=- FP=- FN=- restore=OK
+X12 truth=- FP=- FN=- restore=OK
+rows=44 exact=44 restore=44 all_negative_false_rows=0/12
+kind TP FP FN FP/predicted FN/annotated false_rows/absent
+phone 15 0 0 0/15 0/15 0/32
+id_card 6 0 0 0/6 0/6 0/38
+bank_card 6 0 0 0/6 0/6 0/38
+name 15 0 0 0/15 0/15 0/33
+address 8 0 0 0/8 0/8 0/36
+entities TP=50 FP=0 FN=0
+Regression corpus only
+fields rows=348 unique=348 negative_rows_with_hits=0/68
+field truth TP FP FN preserve_rows preserved_rows false_rows absent_row_fp recall
+phone 157 157 0 0 227 227 0 0.00% 100.00%
+id_card 80 80 0 0 268 268 0 0.00% 100.00%
+bank_card 62 62 0 0 286 286 0 0.00% 100.00%
+name 180 180 0 0 204 204 0 0.00% 100.00%
+address 81 81 0 0 267 267 0 0.00% 100.00%
+unlabelled_name FP 0 FN 1
+tracking_number FP 1 FN 0
+Combined, including two ambiguity probes; both raw inputs rejected at mock boundary
+fields rows=350 unique=350 negative_rows_with_hits=1/69
+field truth TP FP FN preserve_rows preserved_rows false_rows absent_row_fp recall
+phone 157 157 1 0 229 228 1 0.44% 100.00%
+id_card 80 80 0 0 270 270 0 0.00% 100.00%
+bank_card 62 62 0 0 288 288 0 0.00% 100.00%
+name 181 180 0 1 205 205 0 0.00% 99.45%
+address 81 81 0 0 269 269 0 0.00% 100.00%
+PASS two loopback processes, distinct SQLite and issuers, same subject and actor IDs, both directions
+PASS actor, subject, city/site, purpose, view/export and approval boundaries +299/+300 s
+PASS rights review, one-use copy, correction and download boundaries +604799/+604800 s
+PASS HTTP status counts {200: 47, 401: 8, 403: 56, 409: 1, 422: 3} each rejection audited once
+PASS rotation rolled back before commit: no new marker, staged key, ledger row or audit row
+PASS eight concurrent callers, four serialized rotations and four envelopes readable on reopen
+PASS 8/8 inconsistent key or audit states rejected on open
+PASS post-commit activation failure quarantines store, retains material and refuses restart
+PASS separate matched offline copy reopens at prior checkpoint, no replay of later work
+PASS audit matrix 63/63 cell changes, 7/7 deletions, reorder, duplicate and malformed checkpoint
+PASS malformed and reused synthetic service credentials rejected before config replacement
+PASS logs: process stdout/stderr bytes 0 0 - 6 error responses, headers and 12 audit rows checked; zero marker matches, 2 positive controls
+PASS verification complete

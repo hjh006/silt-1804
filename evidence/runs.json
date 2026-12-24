@@ -1,0 +1,148 @@
+{
+  "distributions": {
+    "PyJWT": {
+      "license_metadata": "MIT",
+      "version": "2.15.1"
+    },
+    "absl-py": {
+      "license_metadata": "Apache-2.0",
+      "version": "2.5.1"
+    },
+    "annotated-doc": {
+      "license_metadata": "MIT",
+      "version": "0.0.5"
+    },
+    "annotated-types": {
+      "license_metadata": "MIT",
+      "version": "0.8.0"
+    },
+    "anyio": {
+      "license_metadata": "MIT",
+      "version": "4.14.2"
+    },
+    "asyncpg": {
+      "license_metadata": "Apache-2.0",
+      "version": "0.32.0"
+    },
+    "bazel_runfiles": {
+      "license_metadata": "UNKNOWN",
+      "version": "2.5.2"
+    },
+    "click": {
+      "license_metadata": "BSD-3-Clause",
+      "version": "8.4.2"
+    },
+    "fastapi": {
+      "license_metadata": "MIT",
+      "version": "0.141.1"
+    },
+    "h11": {
+      "license_metadata": "MIT",
+      "version": "0.16.0"
+    },
+    "idna": {
+      "license_metadata": "BSD-3-Clause",
+      "version": "3.18"
+    },
+    "protobuf": {
+      "license_metadata": "BSD-3-Clause",
+      "version": "7.37.1"
+    },
+    "pydantic": {
+      "license_metadata": "MIT",
+      "version": "2.13.4"
+    },
+    "pydantic_core": {
+      "license_metadata": "MIT",
+      "version": "2.46.4"
+    },
+    "starlette": {
+      "license_metadata": "BSD-3-Clause",
+      "version": "1.6.0"
+    },
+    "tink": {
+      "license_metadata": "Apache 2.0",
+      "version": "1.16.1"
+    },
+    "typing-inspection": {
+      "license_metadata": "MIT",
+      "version": "0.4.3"
+    },
+    "typing_extensions": {
+      "license_metadata": "PSF-2.0",
+      "version": "4.16.0"
+    },
+    "uvicorn": {
+      "license_metadata": "BSD-3-Clause",
+      "version": "0.52.1"
+    },
+    "valkey": {
+      "license_metadata": "MIT License",
+      "version": "6.2.0"
+    }
+  },
+  "interpreter": "CPython",
+  "kernel": "6.18.64",
+  "machine": "x86_64",
+  "os": "Linux",
+  "pip": "26.3",
+  "python": "3.12.16",
+  "steps": [
+    {
+      "argv": "python3 -B -m pip check",
+      "end_utc": "2026-12-24T11:38:26.075405+00:00",
+      "exit": 0,
+      "output": "evidence/requirements.txt",
+      "start_utc": "2026-12-24T11:38:25.850012+00:00",
+      "wall_seconds": 0.225393
+    },
+    {
+      "argv": "python3 -B check_dependencies.py --pg",
+      "end_utc": "2026-12-24T11:38:26.164700+00:00",
+      "exit": 0,
+      "output": "evidence/installed.txt",
+      "start_utc": "2026-12-24T11:38:26.075723+00:00",
+      "wall_seconds": 0.088977
+    },
+    {
+      "argv": "python3 -B -m tests.entry",
+      "end_utc": "2026-12-24T11:38:26.765184+00:00",
+      "exit": 0,
+      "output": "evidence/entry.txt",
+      "start_utc": "2026-12-24T11:38:26.164972+00:00",
+      "wall_seconds": 0.600212
+    },
+    {
+      "argv": "python3 -B verify.py",
+      "end_utc": "2026-12-24T11:38:30.895344+00:00",
+      "exit": 0,
+      "output": "evidence/local.txt",
+      "start_utc": "2026-12-24T11:38:26.765414+00:00",
+      "wall_seconds": 4.12993
+    },
+    {
+      "argv": "python3 -B verify_pg.py --pg-bin \"$PG_BIN\" --valkey-bin \"$VALKEY_BIN\"",
+      "end_utc": "2026-12-24T11:38:38.155636+00:00",
+      "exit": 0,
+      "output": "evidence/postgres-valkey.txt",
+      "start_utc": "2026-12-24T11:38:30.895617+00:00",
+      "wall_seconds": 7.260019
+    },
+    {
+      "argv": "python3 -B -m shield.audit --change-row 4",
+      "end_utc": "2026-12-24T11:38:38.211538+00:00",
+      "exit": 0,
+      "output": "evidence/audit.txt",
+      "start_utc": "2026-12-24T11:38:38.155912+00:00",
+      "wall_seconds": 0.055626
+    },
+    {
+      "argv": "python3 -B -m sdk.evaluate --detail",
+      "end_utc": "2026-12-24T11:38:38.269321+00:00",
+      "exit": 0,
+      "output": "evidence/spans.txt",
+      "start_utc": "2026-12-24T11:38:38.211733+00:00",
+      "wall_seconds": 0.057588
+    }
+  ]
+}

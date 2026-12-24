@@ -1,0 +1,165 @@
+{
+  "checked_at": "2026-12-24T10:57:38.002579+00:00",
+  "results": [
+    {
+      "package": "PyJWT",
+      "version": "2.15.1",
+      "advisory_ids": [],
+      "response_sha256": "f13089db8caff0efbdec85ab5c3fa281a3cc76d5b708c74fab427c98e1f29a0d",
+      "source": "https://pypi.org/pypi/PyJWT/2.15.1/json",
+      "status": "checked"
+    },
+    {
+      "package": "absl-py",
+      "version": "2.5.1",
+      "advisory_ids": [],
+      "response_sha256": "008786801f40a1b81f02aa77bd94fcb9129b4ba1cee7643d26cd95b71be4c39c",
+      "source": "https://pypi.org/pypi/absl-py/2.5.1/json",
+      "status": "checked"
+    },
+    {
+      "package": "annotated-doc",
+      "version": "0.0.5",
+      "advisory_ids": [],
+      "response_sha256": "e14bac3465ee27c67a8b6cb27c3bfc628d167ee43851c721b354c73b5f577229",
+      "source": "https://pypi.org/pypi/annotated-doc/0.0.5/json",
+      "status": "checked"
+    },
+    {
+      "package": "annotated-types",
+      "version": "0.8.0",
+      "advisory_ids": [],
+      "response_sha256": "a6e8e5b10c8fd2f596bba53e015cd37f6279fb5cec26ce0c5e9968625be4fefa",
+      "source": "https://pypi.org/pypi/annotated-types/0.8.0/json",
+      "status": "checked"
+    },
+    {
+      "package": "anyio",
+      "version": "4.14.2",
+      "advisory_ids": [],
+      "response_sha256": "7e566058963ef5bbcda644c5344515d49fed8bc5c539c6d94a76d32f03ab143a",
+      "source": "https://pypi.org/pypi/anyio/4.14.2/json",
+      "status": "checked"
+    },
+    {
+      "package": "asyncpg",
+      "version": "0.32.0",
+      "advisory_ids": [],
+      "response_sha256": "3c928a8745d9867d80bba335602450e62407302d8b40dae1f5c733e4b9c1f330",
+      "source": "https://pypi.org/pypi/asyncpg/0.32.0/json",
+      "status": "checked"
+    },
+    {
+      "package": "bazel-runfiles",
+      "version": "2.5.2",
+      "advisory_ids": [],
+      "response_sha256": "e61943ac2764ca765a7cfba68d87c586f4c1dfa7a6cac886647b9869a520ecf8",
+      "source": "https://pypi.org/pypi/bazel-runfiles/2.5.2/json",
+      "status": "checked"
+    },
+    {
+      "package": "click",
+      "version": "8.4.2",
+      "advisory_ids": [],
+      "response_sha256": "0a49c22ac9896d3df6123d8e03bc054a98fc2e3405e5f89689e6df5486318343",
+      "source": "https://pypi.org/pypi/click/8.4.2/json",
+      "status": "checked"
+    },
+    {
+      "package": "fastapi",
+      "version": "0.141.1",
+      "advisory_ids": [],
+      "response_sha256": "b6dc22e1508d44a573803fd08bd62eca248f876fbdbb147a4e6867e6ea32f03f",
+      "source": "https://pypi.org/pypi/fastapi/0.141.1/json",
+      "status": "checked"
+    },
+    {
+      "package": "h11",
+      "version": "0.16.0",
+      "advisory_ids": [],
+      "response_sha256": "97f4efb9cc00826f0408076983adc1a1e48e8f2cabf403aaf250f724e081440d",
+      "source": "https://pypi.org/pypi/h11/0.16.0/json",
+      "status": "checked"
+    },
+    {
+      "package": "idna",
+      "version": "3.18",
+      "advisory_ids": [],
+      "response_sha256": "2ebbaf28a3b9a0483dfdbf533f91d5dd096bfe5a779ae3434db66cfc99abb49a",
+      "source": "https://pypi.org/pypi/idna/3.18/json",
+      "status": "checked"
+    },
+    {
+      "package": "protobuf",
+      "version": "7.37.1",
+      "advisory_ids": [],
+      "response_sha256": "5e6e49047b29b5e03166c32239cc608782984194632900a026871c134b7af0d5",
+      "source": "https://pypi.org/pypi/protobuf/7.37.1/json",
+      "status": "checked"
+    },
+    {
+      "package": "pydantic",
+      "version": "2.13.4",
+      "advisory_ids": [],
+      "response_sha256": "feb5c18b95728b5535fe082e3a0b53fa25412b51d159ef5d87db3f13dda5caec",
+      "source": "https://pypi.org/pypi/pydantic/2.13.4/json",
+      "status": "checked"
+    },
+    {
+      "package": "pydantic-core",
+      "version": "2.46.4",
+      "advisory_ids": [],
+      "response_sha256": "c633e8befb6524a555e75be9c9425a9e74718a02f2475e61cb02da3c75129bbe",
+      "source": "https://pypi.org/pypi/pydantic-core/2.46.4/json",
+      "status": "checked"
+    },
+    {
+      "package": "starlette",
+      "version": "1.6.0",
+      "advisory_ids": [],
+      "response_sha256": "1e5120a2038762ce5d04a462bb35494f64456df4c301315ae2683738f8fac181",
+      "source": "https://pypi.org/pypi/starlette/1.6.0/json",
+      "status": "checked"
+    },
+    {
+      "package": "tink",
+      "version": "1.16.1",
+      "advisory_ids": [],
+      "response_sha256": "c06baeaaa532cb32b22039ed4ee751f65042df08d5946dcda5ac32cd6ec53bd4",
+      "source": "https://pypi.org/pypi/tink/1.16.1/json",
+      "status": "checked"
+    },
+    {
+      "package": "typing-extensions",
+      "version": "4.16.0",
+      "advisory_ids": [],
+      "response_sha256": "2140da00d62dde967f52d0be0ae28444f1d6a3fe603f52c83c23988c32122d5a",
+      "source": "https://pypi.org/pypi/typing-extensions/4.16.0/json",
+      "status": "checked"
+    },
+    {
+      "package": "typing-inspection",
+      "version": "0.4.3",
+      "advisory_ids": [],
+      "response_sha256": "ba36f602c576821d2bee8da79678f89f9cbe68884aa3ab3a2de52515ef258f0e",
+      "source": "https://pypi.org/pypi/typing-inspection/0.4.3/json",
+      "status": "checked"
+    },
+    {
+      "package": "uvicorn",
+      "version": "0.52.1",
+      "advisory_ids": [],
+      "response_sha256": "e3d048715b21a5cd7658aeb69db0cb63c69081e6ce2237687be8687181060b79",
+      "source": "https://pypi.org/pypi/uvicorn/0.52.1/json",
+      "status": "checked"
+    },
+    {
+      "package": "valkey",
+      "version": "6.2.0",
+      "advisory_ids": [],
+      "response_sha256": "228b4dcdb53bc2db9b7a3a70d31949cb7cd3ad38234527c0cdd4aa44caa8bfca",
+      "source": "https://pypi.org/pypi/valkey/6.2.0/json",
+      "status": "checked"
+    }
+  ]
+}

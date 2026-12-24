@@ -1,0 +1,162 @@
+[
+  {
+    "package": "absl-py",
+    "version": "2.5.1",
+    "metadata": "Apache-2.0",
+    "basis": "distribution metadata",
+    "assessed": "Apache-2.0",
+    "allowlist": "matched"
+  },
+  {
+    "package": "annotated-doc",
+    "version": "0.0.5",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "annotated-types",
+    "version": "0.8.0",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "anyio",
+    "version": "4.14.2",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "asyncpg",
+    "version": "0.32.0",
+    "metadata": "Apache-2.0",
+    "basis": "distribution metadata",
+    "assessed": "Apache-2.0",
+    "allowlist": "matched"
+  },
+  {
+    "package": "bazel-runfiles",
+    "version": "2.5.2",
+    "metadata": "UNKNOWN",
+    "basis": "both source headers and hashes, metadata lacks license field",
+    "assessed": "Apache-2.0",
+    "allowlist": "matched"
+  },
+  {
+    "package": "click",
+    "version": "8.4.2",
+    "metadata": "BSD-3-Clause",
+    "basis": "distribution metadata",
+    "assessed": "BSD-3-Clause",
+    "allowlist": "matched"
+  },
+  {
+    "package": "fastapi",
+    "version": "0.141.1",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "h11",
+    "version": "0.16.0",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "idna",
+    "version": "3.18",
+    "metadata": "BSD-3-Clause",
+    "basis": "distribution metadata",
+    "assessed": "BSD-3-Clause",
+    "allowlist": "matched"
+  },
+  {
+    "package": "protobuf",
+    "version": "7.37.1",
+    "metadata": "BSD-3-Clause",
+    "basis": "distribution metadata",
+    "assessed": "BSD-3-Clause",
+    "allowlist": "matched"
+  },
+  {
+    "package": "pydantic",
+    "version": "2.13.4",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "pydantic-core",
+    "version": "2.46.4",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "PyJWT",
+    "version": "2.15.1",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "starlette",
+    "version": "1.6.0",
+    "metadata": "BSD-3-Clause",
+    "basis": "distribution metadata",
+    "assessed": "BSD-3-Clause",
+    "allowlist": "matched"
+  },
+  {
+    "package": "tink",
+    "version": "1.16.1",
+    "metadata": "Apache 2.0",
+    "basis": "distribution metadata",
+    "assessed": "Apache-2.0",
+    "allowlist": "matched"
+  },
+  {
+    "package": "typing-extensions",
+    "version": "4.16.0",
+    "metadata": "PSF-2.0",
+    "basis": "distribution metadata",
+    "assessed": "PSF-2.0",
+    "allowlist": "unresolved"
+  },
+  {
+    "package": "typing-inspection",
+    "version": "0.4.3",
+    "metadata": "MIT",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  },
+  {
+    "package": "uvicorn",
+    "version": "0.52.1",
+    "metadata": "BSD-3-Clause",
+    "basis": "distribution metadata",
+    "assessed": "BSD-3-Clause",
+    "allowlist": "matched"
+  },
+  {
+    "package": "valkey",
+    "version": "6.2.0",
+    "metadata": "MIT License",
+    "basis": "distribution metadata",
+    "assessed": "MIT",
+    "allowlist": "matched"
+  }
+]

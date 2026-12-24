@@ -1,0 +1,2 @@
+PASS serve.py: health 200, OpenAPI paths 16 unauthenticated request 401
+PASS temporary volume bootstrap idempotency (host only)

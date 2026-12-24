@@ -1,0 +1,2 @@
+PASS signed audit: changed rows located 5/5, deletion checks 3/3 (incl. tail)
+first_invalid_row 4

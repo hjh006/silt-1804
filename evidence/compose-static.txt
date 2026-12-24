@@ -1,0 +1,4 @@
+Python 3.12.16 PyYAML 6.0.3 jsonschema 4.26.0
+PASS official Compose schema (Git blob 4c41e2e5d4b9c5f6e61733e09e6cb8cdc77deef7)
+PASS static readiness dependencies, declared storage, owner mount isolation, published ports
+STATIC ONLY: no Docker, Compose execution, mounted volumes or image tests
